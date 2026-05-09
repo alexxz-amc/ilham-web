@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Pulse Agency — agencia de marketing digital especializada en SEO, redes sociales, paid ads y branding." />
+<title>Pulse Agency — Marketing que late</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+        </svg>
+      </span>
+      Pulse Agency
+    </a>
+    <div class="nav-links">
+      <a href="#services" data-i18n="nav.services">Servicios</a>
+      <a href="#cases" data-i18n="nav.cases">Casos</a>
+      <a href="#about" data-i18n="nav.about">Nosotros</a>
+      <a href="#blog" data-i18n="nav.blog">Blog</a>
+      <a href="#contact" data-i18n="nav.contact">Contacto</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="lang-toggle" title="Cambiar idioma">ES</button>
+      <button class="icon-btn" id="theme-toggle" title="Modo oscuro">
+        <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-primary" data-i18n="nav.cta">Hablemos</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <canvas id="three-canvas"></canvas>
+  <div class="container hero-content">
+    <div class="hero-badge reveal">
+      <span class="dot"></span>
+      <span data-i18n="hero.badge">Aceptando nuevos proyectos · 2026</span>
+    </div>
+    <h1 class="reveal" data-i18n="hero.title">
+      Marketing que <span class="gradient-text">late</span> con tu marca.
+    </h1>
+    <p class="reveal" data-i18n="hero.subtitle">
+      Estrategias creativas, datos en tiempo real y campañas que convierten. En Pulse Agency convertimos tu negocio en una marca con pulso propio.
+    </p>
+    <div class="hero-actions reveal">
+      <a href="#contact" class="btn btn-primary">
+        <span data-i18n="hero.cta1">Empezar proyecto</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#services" class="btn btn-ghost" data-i18n="hero.cta2">Ver servicios</a>
+    </div>
+    <div class="hero-stats">
+      <div class="reveal">
+        <div class="stat-num">+150</div>
+        <div class="stat-label" data-i18n="stats.clients">Clientes felices</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num">12M+</div>
+        <div class="stat-label" data-i18n="stats.reach">Personas alcanzadas</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num">4.9★</div>
+        <div class="stat-label" data-i18n="stats.rating">Valoración media</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num">8</div>
+        <div class="stat-label" data-i18n="stats.years">Años de experiencia</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag" data-i18n="services.tag">Servicios</span>
+      <h2 data-i18n="services.title">Todo lo que tu marca necesita</h2>
+      <p data-i18n="services.subtitle">Servicios integrales de marketing digital diseñados para hacer crecer tu negocio.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal" data-tilt>
+        <span class="card-glow"></span>
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </div>
+        <h3 class="service-title" data-i18n="serv.seo.title">SEO</h3>
+        <p class="service-desc" data-i18n="serv.seo.desc">Posicionamos tu web en lo más alto de Google con estrategias on-page, técnico y linkbuilding.</p>
+      </div>
+      <div class="service-card reveal" data-tilt>
+        <span class="card-glow"></span>
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4 12 14.01l-3-3"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h3 class="service-title" data-i18n="serv.social.title">Redes Sociales</h3>
+        <p class="service-desc" data-i18n="serv.social.desc">Creamos comunidades activas en Instagram, TikTok, LinkedIn y X con contenido que convierte.</p>
+      </div>
+      <div class="service-card reveal" data-tilt>
+        <span class="card-glow"></span>
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="14 7 21 7 21 14"/></svg>
+        </div>
+        <h3 class="service-title" data-i18n="serv.ads.title">Paid Ads</h3>
+        <p class="service-desc" data-i18n="serv.ads.desc">Campañas de Google, Meta y TikTok Ads optimizadas para máximo ROI con seguimiento real.</p>
+      </div>
+      <div class="service-card reveal" data-tilt>
+        <span class="card-glow"></span>
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        </div>
+        <h3 class="service-title" data-i18n="serv.brand.title">Branding</h3>
+        <p class="service-desc" data-i18n="serv.brand.desc">Identidad visual completa: logo, paleta, tipografía y manual de marca con personalidad única.</p>
+      </div>
+      <div class="service-card reveal" data-tilt>
+        <span class="card-glow"></span>
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </div>
+        <h3 class="service-title" data-i18n="serv.content.title">Contenido</h3>
+        <p class="service-desc" data-i18n="serv.content.desc">Copywriting, blog, vídeo y fotografía profesional pensados para tu audiencia ideal.</p>
+      </div>
+      <div class="service-card reveal" data-tilt>
+        <span class="card-glow"></span>
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </div>
+        <h3 class="service-title" data-i18n="serv.strategy.title">Estrategia</h3>
+        <p class="service-desc" data-i18n="serv.strategy.desc">Planes de marketing 360°, análisis de competencia y métricas que importan para tu negocio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section id="cases">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag" data-i18n="cases.tag">Casos de éxito</span>
+      <h2 data-i18n="cases.title">Resultados que hablan por sí solos</h2>
+      <p data-i18n="cases.subtitle">Marcas que crecieron con nosotros y los números que lo demuestran.</p>
+    </div>
+    <div class="cases-grid">
+      <div class="case-card reveal">
+        <span class="case-tag">E-COMMERCE</span>
+        <h3>Lumière Beauty</h3>
+        <p data-i18n="case.1">Estrategia full-funnel en Meta + SEO. Triplicamos sus ventas online en 4 meses.</p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>+312%</strong><span data-i18n="metric.sales">Ventas</span></div>
+          <div class="case-metric"><strong>2.8x</strong><span>ROAS</span></div>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <span class="case-tag">SaaS</span>
+        <h3>NorthStack</h3>
+        <p data-i18n="case.2">Lanzamiento global con SEO técnico, contenido y campañas de adquisición B2B.</p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>+85k</strong><span data-i18n="metric.signups">Registros</span></div>
+          <div class="case-metric"><strong>-40%</strong><span>CAC</span></div>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <span class="case-tag">RETAIL</span>
+        <h3>Verdana Café</h3>
+        <p data-i18n="case.3">Branding completo + redes sociales. Posicionados como referente local en 6 meses.</p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>+520%</strong><span data-i18n="metric.followers">Seguidores</span></div>
+          <div class="case-metric"><strong>+180%</strong><span data-i18n="metric.traffic">Tráfico local</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-tag" data-i18n="about.tag">Sobre nosotros</span>
+        <h2 data-i18n="about.title">Un equipo apasionado por <span class="gradient-text">hacer crecer marcas</span></h2>
+        <p data-i18n="about.p1">Somos un equipo multidisciplinar de estrategas, creativos y analistas con un objetivo claro: que tu marca tenga el pulso que merece.</p>
+        <p data-i18n="about.p2">Combinamos creatividad, datos y tecnología para entregar resultados medibles. Nada de humo, todo transparente.</p>
+        <ul class="feature-list">
+          <li><span class="check-icon">✓</span> <span data-i18n="about.f1">Reportes mensuales transparentes</span></li>
+          <li><span class="check-icon">✓</span> <span data-i18n="about.f2">Equipo dedicado para tu cuenta</span></li>
+          <li><span class="check-icon">✓</span> <span data-i18n="about.f3">Sin permanencias ni letra pequeña</span></li>
+          <li><span class="check-icon">✓</span> <span data-i18n="about.f4">Cultura de testing y mejora continua</span></li>
+        </ul>
+      </div>
+      <div class="team-grid reveal">
+        <div class="team-card">
+          <div class="team-avatar">IL</div>
+          <h4>Ilham</h4>
+          <span class="role" data-i18n="role.ceo">Founder & CEO</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">SM</div>
+          <h4>Sofía Martín</h4>
+          <span class="role" data-i18n="role.creative">Creative Director</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">AR</div>
+          <h4>Adrián Ruiz</h4>
+          <span class="role" data-i18n="role.media">Head of Media</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">LV</div>
+          <h4>Lucía Vega</h4>
+          <span class="role" data-i18n="role.seo">SEO Lead</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag" data-i18n="blog.tag">Blog</span>
+      <h2 data-i18n="blog.title">Aprende con nosotros</h2>
+      <p data-i18n="blog.subtitle">Artículos, guías y casos prácticos para que tu marketing crezca cada día.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card reveal">
+        <div class="blog-cover"></div>
+        <div class="blog-body">
+          <div class="blog-meta">SEO · 6 min</div>
+          <h3 data-i18n="post.1.title">Cómo posicionar en Google con IA en 2026</h3>
+          <p data-i18n="post.1.desc">Las claves para adaptar tu SEO a la búsqueda generativa y a Google SGE.</p>
+        </div>
+      </article>
+      <article class="blog-card reveal">
+        <div class="blog-cover"></div>
+        <div class="blog-body">
+          <div class="blog-meta">PAID ADS · 8 min</div>
+          <h3 data-i18n="post.2.title">Meta Ads: estructura de campañas que escalan</h3>
+          <p data-i18n="post.2.desc">Plantilla y proceso para diseñar campañas que aguanten escalado sin romper el ROAS.</p>
+        </div>
+      </article>
+      <article class="blog-card reveal">
+        <div class="blog-cover"></div>
+        <div class="blog-body">
+          <div class="blog-meta">BRANDING · 5 min</div>
+          <h3 data-i18n="post.3.title">El error nº1 al crear una marca desde cero</h3>
+          <p data-i18n="post.3.desc">Por qué empezar por el logo es lo peor que puedes hacer (y por dónde sí empezar).</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-tag" data-i18n="contact.tag">Contacto</span>
+        <h2 data-i18n="contact.title">Hablemos de tu próximo proyecto</h2>
+        <p data-i18n="contact.subtitle">Cuéntanos qué necesitas y te respondemos en menos de 24h. Primera consultoría siempre gratis.</p>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <strong data-i18n="contact.email">Email</strong>
+            <span>hola@pulseagency.com</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <strong data-i18n="contact.phone">Teléfono</strong>
+            <span>+34 600 123 456</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <strong data-i18n="contact.office">Oficina</strong>
+            <span>Madrid, España</span>
+          </div>
+        </div>
+        <div class="calendly-box">
+          <span class="icon">📅</span>
+          <div style="flex:1;">
+            <strong data-i18n="contact.calendly">Agenda una reunión gratis</strong>
+            <span data-i18n="contact.calendlyDesc">Reserva 30 min directamente en nuestro calendario</span>
+          </div>
+          <a href="https://calendly.com/pulseagency" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 8px 16px; font-size: 13px;">
+            <span data-i18n="contact.calendlyCta">Reservar</span>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="form.name">Nombre</label>
+            <input type="text" required placeholder="Tu nombre" />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.email">Email</label>
+            <input type="email" required placeholder="tu@email.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.company">Empresa</label>
+          <input type="text" placeholder="Nombre de tu empresa" />
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.service">Servicio de interés</label>
+          <select>
+            <option data-i18n="form.opt.seo">SEO</option>
+            <option data-i18n="form.opt.social">Redes Sociales</option>
+            <option data-i18n="form.opt.ads">Paid Ads</option>
+            <option data-i18n="form.opt.brand">Branding</option>
+            <option data-i18n="form.opt.full">Estrategia 360°</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.msg">Cuéntanos sobre tu proyecto</label>
+          <textarea placeholder="¿En qué podemos ayudarte?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+          <span data-i18n="form.send">Enviar mensaje</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-mark">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </span>
+          Pulse Agency
+        </div>
+        <p data-i18n="footer.tagline">Marketing digital con pulso propio. Hacemos que las marcas crezcan con creatividad y datos.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-link" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-link" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.company">Empresa</h4>
+        <ul>
+          <li><a href="#about" data-i18n="footer.about">Sobre nosotros</a></li>
+          <li><a href="#cases" data-i18n="footer.cases">Casos</a></li>
+          <li><a href="#blog" data-i18n="footer.blog">Blog</a></li>
+          <li><a href="#" data-i18n="footer.careers">Trabajamos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.services">Servicios</h4>
+        <ul>
+          <li><a href="#services">SEO</a></li>
+          <li><a href="#services" data-i18n="footer.s2">Redes Sociales</a></li>
+          <li><a href="#services">Paid Ads</a></li>
+          <li><a href="#services" data-i18n="footer.s4">Branding</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legal">Legal</h4>
+        <ul>
+          <li><a href="#" data-i18n="footer.privacy">Privacidad</a></li>
+          <li><a href="#" data-i18n="footer.terms">Términos</a></li>
+          <li><a href="#" data-i18n="footer.cookies">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Pulse Agency. <span data-i18n="footer.rights">Todos los derechos reservados.</span> 💙
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CHATBOT ============ -->
+<button class="chatbot-bubble" id="chatbot-bubble" aria-label="Abrir chat">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</button>
+
+<div class="chatbot-window" id="chatbot-window" role="dialog">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+    </div>
+    <div class="chatbot-info">
+      <strong>Pulse Assistant</strong>
+      <div class="chatbot-status" data-i18n="chat.status">En línea · IA</div>
+    </div>
+    <button class="chatbot-close" id="chatbot-close" aria-label="Cerrar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="chatbot-messages" id="chatbot-messages">
+    <div class="msg msg-bot" data-i18n="chat.welcome">¡Hola! 👋 Soy el asistente de Pulse Agency. ¿En qué puedo ayudarte hoy?</div>
+  </div>
+  <div class="suggested-questions" id="suggested-questions">
+    <button class="suggest-btn" data-q="¿Qué servicios ofrecéis?">¿Qué servicios ofrecéis?</button>
+    <button class="suggest-btn" data-q="¿Cuáles son vuestros precios?">¿Precios?</button>
+    <button class="suggest-btn" data-q="Quiero una reunión">Quiero una reunión</button>
+  </div>
+  <form class="chatbot-input" id="chatbot-form">
+    <input type="text" id="chatbot-input" placeholder="Escribe tu mensaje..." autocomplete="off" />
+    <button type="submit" aria-label="Enviar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+    </button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
